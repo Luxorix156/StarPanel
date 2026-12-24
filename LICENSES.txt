@@ -1,0 +1,336 @@
+======== THIRD-PARTY.txt ========
+
+StarPanel enthält:
+- Star Citizen SDK, Telemetrie-Schnittstelle (.proto), Copyright Cloud Imperium Games, siehe NOTICE und LICENSE
+- gRPC for .NET, Copyright The gRPC Authors, Apache License 2.0 (Text unten), https://github.com/grpc/grpc-dotnet
+- Google.Protobuf, Copyright Google Inc., BSD-3-Clause (Text unten), https://github.com/protocolbuffers/protobuf
+
+
+======== NOTICE ========
+
+Star Citizen SDK
+Copyright Cloud Imperium Games
+
+This product includes software developed by Cloud Imperium Games.
+The Star Citizen Developer Terms and Licence in LICENSE covers this product.
+Files under /assets are not covered by that licence.
+See assets/LICENSE.md.
+
+The Telemetry Viewer executable contains third-party software,
+including:
+
+- Tauri (https://tauri.app), licensed under Apache-2.0 or MIT.
+- uPlot (https://github.com/leeoniya/uPlot), licensed under MIT.
+- Tailwind CSS (https://tailwindcss.com), licensed under MIT.
+- Saira Condensed font by Omnibus-Type, distributed through
+  @fontsource/saira-condensed, licensed under the SIL Open Font
+  License 1.1.
+- tonic and tokio (Rust crates), licensed under MIT.
+- prost (Rust crate), licensed under Apache-2.0.
+
+THIRD_PARTY_LICENSES.md lists every bundled dependency and its license.
+THIRD_PARTY_NOTICES.txt contains their full license and notice texts.
+
+
+======== LICENSE ========
+
+Star Citizen Developer Terms and Licence
+
+You may use, adapt and share these tools for free, non-commercial Star Citizen projects. Sections 4–5 apply only to developers connecting tools to the game. Only contributors need to sign the separate Contributor Agreement on the last page.
+
+1. Software and documentation
+
+“RSI” means Roberts Space Industries LLC for US residents and Roberts Space Industries International Limited for everyone else. For organisations, use the principal place of business. You must have authority to act for any organisation you represent.
+
+This source-available licence covers designated code, examples, documentation and builds of the Star Citizen SDK, Telemetry Viewer, Reference Docs and StarDeck. You accept the applicable sections 1–8 by selecting “I agree” or exercising these rights after notice. Browsing alone does not count.
+
+RSI grants you a worldwide, non-exclusive, royalty-free, non-transferable copyright and database licence to install, run, copy, study, test, adapt, translate, compile and distribute these materials in source or compiled form, with or without changes. You may incorporate them in your own tools and work offline. Use the materials and adaptations only for Star Citizen. Use in another title, including Squadron 42, or in a general-purpose product needs RSI’s prior written permission.
+
+Include this licence and required notices with every copy. Identify changes. Recipients take their licence directly from RSI. Do not sublicense RSI materials or impose conflicting restrictions. You own your additions and may keep their source private. RSI and its licensors reserve other rights. No express patent licence is granted. Third-party terms, statutory rights and hosting rights remain unaffected.
+
+2. Free access and donations
+
+Keep the tools, documentation, applications and all features free. No fees, advertising, sponsorship, paywalls, paid bundles or tied purchases. Compatibility with a separately purchased game, device or platform is allowed. Any commercial use needs RSI’s prior written agreement.
+
+You may accept voluntary donations outside RSI services to develop or maintain tools, code and documentation, including offline. Name the recipient. Explain that RSI neither collects nor endorses donations. Give donors no benefits, including early access or priority support. This exception to RSI’s fandom guidance covers only these projects.
+
+3. Branding and artwork
+
+Use your own name and branding. Describe compatibility in plain text. Mark public forks as unofficial. Make clear on community releases that your project is independent and neither endorsed nor supported by RSI or Cloud Imperium Games.
+
+No game artwork or logos are licensed except as expressly stated here. In an official StarDeck build distributed by RSI, you may install, cache and display only the icons listed as “StarDeck action icon” in its manifest, solely on each assigned control and its configuration preview for the documented Star Citizen action. Proportionate scaling is allowed.
+
+Do not extract for reuse, modify, redistribute or use icons to raise funds. Keep them out of repositories, forks, community builds and hardware bundles. Any other asset or use needs RSI’s written permission. For legal or security reasons RSI may withdraw icons by notice, allowing reasonable replacement time where practicable.
+
+Connecting to Star Citizen
+
+These two sections apply when you develop, test, distribute or operate a tool that connects to Star Citizen, even if you distribute it without connecting yourself. Players using a finished tool do not need to register as developers.
+
+4. Approved interfaces and player control
+
+You must be at least 18 and of legal age where you live. Accept these terms before integrating. Where an account is needed, use your own valid RSI account in good standing. Never collect players’ passwords or share credentials.
+
+RSI gives you limited, worldwide, non-exclusive, non-transferable, royalty-free permission to build, test, distribute and operate free Star Citizen integrations through interfaces RSI expressly designates for third-party use. Follow the published limits, fields, purposes and commands for each version. RSI authorises players to use compliant tools through those interfaces. Players still need their own right to access the game.
+
+The player controls each action. Display only permitted data to the player it concerns. Send only documented commands that the player deliberately initiates, including through a physical button or accessible input. A display may update automatically in response to telemetry. That update must never trigger a gameplay action.
+
+Do not automate gameplay, use bots or prohibited macros, change game files or game state directly, bypass security, intercept communications, scrape services, connect to unofficial servers or access hidden data or other players’ information. Do not overload services, distribute malware, interfere with players or enable gambling, betting, lotteries or raffles.
+
+Before installation, explain what the tool does, its limitations and how it uses data. Give a support and privacy contact. Check third-party rights, comply with applicable law and follow RSI’s Rules of Conduct.
+
+If you send RSI a build for review, RSI and its group may copy, run and assess it free of charge for that review only. Sending a test build gives RSI no right to publish it. Do not post confidential information in a public repository or issue tracker.
+
+5. Player data and security
+
+Process only what the player needs for their chosen function. Keep telemetry on the player’s device and connected local peripherals unless the documentation expressly permits a specific transfer and the player enables it. Do not sell player data, pool telemetry across players, track, profile or re-identify players, or use their data for advertising.
+
+Each party is responsible for its own processing. Explain purposes, recipients, retention and deletion. Establish a lawful basis, obtain required consent and respect individual rights. Put any necessary data processing, joint control and transfer arrangements in place first. See the RSI Privacy Policy for our practices.
+
+Secure stored and transmitted data, restrict access, keep secrets out of public code and client builds, replace compromised keys and fix vulnerabilities promptly. Use multi-factor authentication on administrative accounts where available.
+
+Report incidents privately through RSI Support without undue delay and within 24 hours of becoming aware of an actual or reasonably suspected compromise that puts players, RSI or the game at risk. Contain it, preserve evidence and share known impacts and actions without live credentials. Cooperate with reasonable checks and meet your own reporting duties.
+
+General terms
+
+6. Changes and ending permissions
+
+RSI may change or retire interfaces, fields or commands. We will give advance notice of material changes where practicable. Stop using retired functionality. We may suspend access as reasonably necessary to protect players, security or fair play, investigate breaches or comply with law. Where practicable and lawful, we will explain why, consider your response and restore access once the grounds end.
+
+You may stop at any time. RSI may end affected permissions for material breach uncorrected 30 days after written notice, or immediately on notice for deliberate misuse, unauthorised public distribution of artwork, serious irremediable breach or repeated material breaches. We may close the programme on reasonable advance notice where practicable.
+
+When permission ends, stop the affected use and distribution, remove affected materials you control and revoke relevant credentials. Notify affected users of lost functionality. Loss of interface access alone does not end the software licence. Compliant recipients keep their own rights. Earlier claims, ownership, confidentiality, data, liability and dispute provisions survive as needed.
+
+Protect confidential information received from RSI. Use it only as authorised and share it only on a need-to-know basis under equivalent duties. Lawful disclosures remain protected. Delete it and personal data when no longer needed, subject to lawful retention.
+
+7. Responsibility for loss
+
+RSI gives no assurance of updates, availability, accuracy or compatibility. Consumers retain statutory remedies, including for device damage, and may recover foreseeable losses as required by law. Nothing limits liability for death or personal injury caused by negligence, fraud, fraudulent misrepresentation, wilful misconduct, gross negligence or any non-excludable liability.
+
+Business users only. Subject to these protections, RSI excludes lost profits and indirect or consequential loss. Only for claims under sections 4–5, RSI also excludes lost revenue and business interruption and limits aggregate liability to £1,000 or local equivalent. Where German law applies, these exclusions and cap do not apply. For ordinary negligence, business liability there is limited to foreseeable, typical loss from breach of essential duties, subject to guarantees and mandatory rights.
+
+If you integrate a tool in the course of business, reimburse RSI and its group for reasonable defence costs, final awards and approved settlements on third-party claims to the extent caused by your infringement of intellectual property or unlawful processing of player data. This excludes loss caused by RSI or authorised use of RSI materials. RSI must notify you promptly and let you defend. Neither party may bind the other to a settlement without consent.
+
+8. Which terms apply
+
+These terms prevail only for expressly permitted uses. RSI’s Terms of Service and EULA otherwise govern accounts, purchases and play. California law governs US agreements. The law of England and Wales governs all others. Businesses submit to the exclusive jurisdiction of the courts of Los Angeles County or England and Wales respectively. Mandatory local protections and consumers’ rights to use local courts remain unaffected. Player dispute procedures do not extend to claims solely under these terms.
+
+We will give reasonable advance notice of material changes where practicable. Changes apply on acceptance to future use. Earlier copies retain their licence. Send notices through RSI Support. RSI may use your account or contact details for individual notices.
+
+
+======== Apache-2.0.txt ========
+
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        https://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+
+======== Protobuf-BSD-3-Clause.txt ========
+
+Copyright 2008 Google Inc.  All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+    * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+    * Neither the name of Google Inc. nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Code generated by the Protocol Buffer compiler is owned by the owner
+of the input file used when generating it.  This code is not
+standalone and requires a support library to be linked with it.  This
+support library is itself covered by the above license.
+
+
