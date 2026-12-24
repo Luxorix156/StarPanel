@@ -44,4 +44,4 @@ Open an [issue](https://github.com/Luxorix156/StarPanel/issues). Issues are publ
 
 StarPanel is a free, unofficial fan project. It is not endorsed or supported by Cloud Imperium Games, Roberts Space Industries, Corsair or Elgato. It uses the Star Citizen telemetry interface under the Star Citizen Developer Terms and Licence. All licence texts are in [LICENSES.txt](LICENSES.txt).
 
-The code, texts and images were created with the help of AI.
+
