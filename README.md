@@ -21,10 +21,10 @@ This page provides the free helper app for Windows. The iCUE widget connects to 
 1. In Star Citizen, open Options > Comms, FOIP, VR & Head Tracking. Turn on telemetry and actions, then copy the Game Telemetry Passphrase.
 2. Start `StarPanel.exe`. The app is not signed, so Windows shows a warning the first time.
 3. Read and accept the terms, then paste the passphrase.
-4. Add the StarPanel widget in iCUE in size Extra Large and allow access to localhost.
-5. The widget shows a four-digit number. Open the StarPanel settings and confirm the same number. You only do this once.
+4. Click "Save and install widget in iCUE" and allow access to localhost. Then place the StarPanel widget on the display in size Extra Large.
+5. If you got the widget from the Elgato Marketplace instead, it shows a four-digit number. Confirm the same number in the StarPanel settings. You only do this once.
 
-The app and its built-in guide are currently in German. The widget is in English.
+The app has a built-in guide. Open it from the settings or from the menu of the icon next to the clock.
 
 ## Good to know
 

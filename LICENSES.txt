@@ -1,9 +1,9 @@
 ======== THIRD-PARTY.txt ========
 
-StarPanel enthält:
-- Star Citizen SDK, Telemetrie-Schnittstelle (.proto), Copyright Cloud Imperium Games, siehe NOTICE und LICENSE
-- gRPC for .NET, Copyright The gRPC Authors, Apache License 2.0 (Text unten), https://github.com/grpc/grpc-dotnet
-- Google.Protobuf, Copyright Google Inc., BSD-3-Clause (Text unten), https://github.com/protocolbuffers/protobuf
+StarPanel contains:
+- Star Citizen SDK, telemetry interface (.proto), Copyright Cloud Imperium Games, see NOTICE and LICENSE
+- gRPC for .NET, Copyright The gRPC Authors, Apache License 2.0 (text below), https://github.com/grpc/grpc-dotnet
+- Google.Protobuf, Copyright Google Inc., BSD-3-Clause (text below), https://github.com/protocolbuffers/protobuf
 
 
 ======== NOTICE ========
