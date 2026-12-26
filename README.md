@@ -8,6 +8,15 @@ This page provides the free helper app for Windows. The iCUE widget connects to 
 
 **[Download StarPanel.exe](https://github.com/Luxorix156/StarPanel/releases/latest)**
 
+### "Windows protected your PC"?
+
+Windows may show a blue warning when you first start the app. It appears because StarPanel is new and not signed. To start it:
+
+1. Click **More info**.
+2. Click **Run anyway**.
+
+Only do this if you downloaded `StarPanel.exe` from this page. To check your file, compare its SHA-256 with the one in the [release notes](https://github.com/Luxorix156/StarPanel/releases/latest).
+
 > This is an early test version. Not every key has been checked in the real game. Try keys such as POWER and DOORS while landed in a safe place first.
 
 ## Requirements
@@ -19,7 +28,7 @@ This page provides the free helper app for Windows. The iCUE widget connects to 
 ## Setup
 
 1. In Star Citizen, open Options > Comms, FOIP, VR & Head Tracking. Turn on telemetry and actions, then copy the Game Telemetry Passphrase.
-2. Start `StarPanel.exe`. The app is not signed, so Windows shows a warning the first time.
+2. Start `StarPanel.exe`. If Windows shows a blue warning, click **More info**, then **Run anyway**.
 3. Read and accept the terms, then paste the passphrase.
 4. Click "Save and install widget in iCUE" and allow access to localhost. Then place the StarPanel widget on the display in size Extra Large.
 5. If you got the widget from the Elgato Marketplace instead, it shows a four-digit number. Confirm the same number in the StarPanel settings. You only do this once.
